@@ -1,0 +1,290 @@
+[
+    {
+        "seyahat_id": 1,
+        "gidis_yeri": "Maldivler",
+        "tarih": "2026-07-15",
+        "konaklama": {
+            "otel_adi": "Soneva Jani Water Villa",
+            "fiyat": 45000,
+            "gece_sayisi": 7
+        },
+        "plan": {
+            "rota": "Male -> Water Villas -> Coral Reefs",
+            "aktiviteler": [
+                "Su sporları",
+                "Mercan resifi dalışı",
+                "Lüks spa tedavisi",
+                "Sunset dolphin cruise"
+            ],
+            "notlar": "5 yıldızlı water villa deneyimi. Ultra modern cam tavan ile yıldız seyretme."
+        },
+        "ulasim_tipi": "Ucak",
+        "ulasim_maliyeti": 8500,
+        "hatirlatma_gunleri": [30, 14, 7, 3, 1],
+        "gorsel_yolu": "assets/Soneva Jani Water Villa.png"
+    },
+    {
+        "seyahat_id": 2,
+        "gidis_yeri": "Paris",
+        "tarih": "2026-06-10",
+        "konaklama": {
+            "otel_adi": "Ritz Paris - Presidential Suite",
+            "fiyat": 35000,
+            "gece_sayisi": 5
+        },
+        "plan": {
+            "rota": "Eiffel Kulesi -> Louvre -> Sainte Chapelle -> Arc de Triomphe",
+            "aktiviteler": [
+                "Muze tuğ",
+                "Seine nehri gezisi",
+                "Gourmet yemek deneyimi",
+                "Fashion District gezisi"
+            ],
+            "notlar": "Paris'in en ikoniktir lokasyonları. VIP turlar ve özel rehber."
+        },
+        "ulasim_tipi": "Ucak",
+        "ulasim_maliyeti": 6200,
+        "hatirlatma_gunleri": [30, 14, 7, 3],
+        "gorsel_yolu": "assets/Ritz Paris - Presidential Suite.png"
+    },
+    {
+        "seyahat_id": 3,
+        "gidis_yeri": "Tokio",
+        "tarih": "2026-08-20",
+        "konaklama": {
+            "otel_adi": "Mandarin Oriental Tokyo",
+            "fiyat": 28000,
+            "gece_sayisi": 6
+        },
+        "plan": {
+            "rota": "Shibuya -> Shinjuku -> Akihabara -> Imperial Palace",
+            "aktiviteler": [
+                "Teknoloji marketi turu",
+                "Geleneksel çay seremonyı",
+                "Sumo güreşi izleme",
+                "Michelin yıldızlı restoran"
+            ],
+            "notlar": "Modern Japonya'nın kalbi. Gelenekle modernitesi bir arada."
+        },
+        "ulasim_tipi": "Ucak",
+        "ulasim_maliyeti": 9800,
+        "hatirlatma_gunleri": [30, 14, 7, 3],
+        "gorsel_yolu": "assets/Mandarin Oriental Tokyo.png"
+    },
+    {
+        "seyahat_id": 4,
+        "gidis_yeri": "Dubai",
+        "tarih": "2026-09-05",
+        "konaklama": {
+            "otel_adi": "Burj Al Arab - Royal Suite",
+            "fiyat": 52000,
+            "gece_sayisi": 5
+        },
+        "plan": {
+            "rota": "Burj Al Arab -> Palm Jumeirah -> Desert Safari -> Marina",
+            "aktiviteler": [
+                "Lüks alışveriş merkezi turu",
+                "Çöl safari",
+                "Helikopter turu",
+                "Michelin yıldızlı akşam yemeği"
+            ],
+            "notlar": "Dünyanın en lüks oteli. VIP hizmetler ve özel erişim."
+        },
+        "ulasim_tipi": "Ucak",
+        "ulasim_maliyeti": 7800,
+        "hatirlatma_gunleri": [30, 14, 7, 3],
+        "gorsel_yolu": "assets/Burj Al Arab - Royal Suite.png"
+    },
+    {
+        "seyahat_id": 5,
+        "gidis_yeri": "Santorini",
+        "tarih": "2026-07-01",
+        "konaklama": {
+            "otel_adi": "Astra Suites Luxury Villas",
+            "fiyat": 22000,
+            "gece_sayisi": 7
+        },
+        "plan": {
+            "rota": "Oia Village -> Blue Dome Churches -> Caldera -> Wine Tasting",
+            "aktiviteler": [
+                "Sunset viewing at Oia",
+                "Yanardağ gezisi",
+                "Tekne turu",
+                "Yerel şarap tadım"
+            ],
+            "notlar": "Yunanistan'ın en romantik adası. Beyaz ve mavi mimarisi şaşırtıcı."
+        },
+        "ulasim_tipi": "Ucak",
+        "ulasim_maliyeti": 5400,
+        "hatirlatma_gunleri": [30, 14, 7, 3],
+        "gorsel_yolu": "assets/Astra Suites Luxury Villas.png"
+    },
+    {
+        "seyahat_id": 6,
+        "gidis_yeri": "Bali",
+        "tarih": "2026-10-12",
+        "konaklama": {
+            "otel_adi": "Four Seasons Ubud Bali",
+            "fiyat": 18000,
+            "gece_sayisi": 8
+        },
+        "plan": {
+            "rota": "Ubud -> Terrace Rice Fields -> Tegallalang -> Beaches",
+            "aktiviteler": [
+                "Yoga ve meditasyon",
+                "Spa ve masaj",
+                "Trekking",
+                "Budist tapınağı gezisi"
+            ],
+            "notlar": "Barış ve huzur bulmanın ideal yeri. Ruhani ve doğal güzellik."
+        },
+        "ulasim_tipi": "Ucak",
+        "ulasim_maliyeti": 6500,
+        "hatirlatma_gunleri": [30, 14, 7, 3],
+        "gorsel_yolu": "assets/Four Seasons Ubud Bali.png"
+    },
+    {
+        "seyahat_id": 7,
+        "gidis_yeri": "Dominik Cumhuriyeti",
+        "tarih": "2026-08-08",
+        "konaklama": {
+            "otel_adi": "Xclusivé Cap Cana Resort",
+            "fiyat": 24000,
+            "gece_sayisi": 6
+        },
+        "plan": {
+            "rota": "Punta Cana -> Samana Bay -> Caribbean Beaches",
+            "aktiviteler": [
+                "Kumsal aktiviteleri",
+                "Tekne turu",
+                "Cenote dalışı",
+                "Tropikal balık tutma"
+            ],
+            "notlar": "Karib denizinin en güzel plajları. Cennet gibi bir ada."
+        },
+        "ulasim_tipi": "Ucak",
+        "ulasim_maliyeti": 7200,
+        "hatirlatma_gunleri": [30, 14, 7, 3],
+        "gorsel_yolu": "assets/Xclusivé Cap Cana Resort.png"
+    },
+    {
+        "seyahat_id": 8,
+        "gidis_yeri": "Zürih",
+        "tarih": "2026-09-20",
+        "konaklama": {
+            "otel_adi": "Dolder Grand Zurich",
+            "fiyat": 26000,
+            "gece_sayisi": 4
+        },
+        "plan": {
+            "rota": "Zurich -> Alps -> Lake Zurich -> Old Town",
+            "aktiviteler": [
+                "Dağcılık",
+                "Göl aktiviteleri",
+                "Çikolata fabrikası turu",
+                "Saat müzesi gezisi"
+            ],
+            "notlar": "İsviçre lüksünün merkezi. Dağlar ve göller mükemmel manzara."
+        },
+        "ulasim_tipi": "Ucak",
+        "ulasim_maliyeti": 5800,
+        "hatirlatma_gunleri": [30, 14, 7, 3],
+        "gorsel_yolu": "assets/Dolder Grand Zurich.png"
+    },
+    {
+        "seyahat_id": 9,
+        "gidis_yeri": "Istanbul",
+        "tarih": "2026-05-15",
+        "konaklama": {
+            "otel_adi": "Four Seasons Sultanahmet",
+            "fiyat": 16000,
+            "gece_sayisi": 5
+        },
+        "plan": {
+            "rota": "Topkapi -> Ayasofya -> Mavi Cami -> Galata Kulesi",
+            "aktiviteler": [
+                "Saray turu",
+                "Bazaar gezisi",
+                "Boğaz teknesi",
+                "Hamam deneyimi"
+            ],
+            "notlar": "Doğu ve Batı'nın buluştugu yer. Tarih ve kültürün merkezi."
+        },
+        "ulasim_tipi": "Arac",
+        "ulasim_maliyeti": 2500,
+        "hatirlatma_gunleri": [14, 7, 3],
+        "gorsel_yolu": "assets/Four Seasons Sultanahmet.png"
+    },
+    {
+        "seyahat_id": 10,
+        "gidis_yeri": "Bora Bora",
+        "tarih": "2026-11-03",
+        "konaklama": {
+            "otel_adi": "St. Regis Bora Bora",
+            "fiyat": 38000,
+            "gece_sayisi": 7
+        },
+        "plan": {
+            "rota": "Vaitape -> Coral Gardens -> Mount Otemanu",
+            "aktiviteler": [
+                "Dalış",
+                "Overwater bungalow deneyimi",
+                "Tekne turu",
+                "Yerel kultura tanısma"
+            ],
+            "notlar": "Güneş batışında okyanus deneyimi. Dünya'nın en romanrik yeri."
+        },
+        "ulasim_tipi": "Ucak",
+        "ulasim_maliyeti": 9500,
+        "hatirlatma_gunleri": [30, 14, 7, 3],
+        "gorsel_yolu": "assets/St. Regis Bora Bora.png"
+    },
+    {
+        "seyahat_id": 11,
+        "gidis_yeri": "Barcelona",
+        "tarih": "2026-06-25",
+        "konaklama": {
+            "otel_adi": "Mandarin Oriental Barcelona",
+            "fiyat": 20000,
+            "gece_sayisi": 5
+        },
+        "plan": {
+            "rota": "Sagrada Familia -> Park Guell -> Gothic Quarter -> Montjuic",
+            "aktiviteler": [
+                "Gaudí mimarı turu",
+                "Kumsal aktiviteleri",
+                "Flamenco gösterisi",
+                "Gourmet yemek deneyimi"
+            ],
+            "notlar": "Gaudí'nin şaheserlerini keşfet. Barcelona'nın enerjisi şaşırtıcı."
+        },
+        "ulasim_tipi": "Ucak",
+        "ulasim_maliyeti": 4800,
+        "hatirlatma_gunleri": [30, 14, 7, 3],
+        "gorsel_yolu": "assets/Mandarin Oriental Barcelona.png"
+    },
+    {
+        "seyahat_id": 12,
+        "gidis_yeri": "Kapstadt",
+        "tarih": "2026-12-01",
+        "konaklama": {
+            "otel_adi": "Twelve Apostles Hotel & Spa",
+            "fiyat": 19000,
+            "gece_sayisi": 6
+        },
+        "plan": {
+            "rota": "Table Mountain -> Cape Point -> Penguin Colony -> Winelands",
+            "aktiviteler": [
+                "Dağ teleferik turu",
+                "Şarap bahçesi gezisi",
+                "Safari",
+                "Kumsal yürüyüşü"
+            ],
+            "notlar": "Afrika'nın en güzel şehri. Doğa ve lüksün mükemmel kombinasyonu."
+        },
+        "ulasim_tipi": "Ucak",
+        "ulasim_maliyeti": 8900,
+        "hatirlatma_gunleri": [30, 14, 7, 3],
+        "gorsel_yolu": "assets/Twelve Apostles Hotel & Spa.png"
+    }
+]
